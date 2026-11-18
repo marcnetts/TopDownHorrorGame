@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://cmpktihcerhcn"
+path="res://.godot/imported/act01-quest01.dialogue-6671ef62a9f2e7a3a80a02242625bef8.tres"
+
+[deps]
+
+source_file="res://resource/act01-quest01.dialogue"
+dest_files=["res://.godot/imported/act01-quest01.dialogue-6671ef62a9f2e7a3a80a02242625bef8.tres"]
+
+[params]
+
+defaults=true

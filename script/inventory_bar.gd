@@ -48,6 +48,15 @@ func use_item() -> void:
 	inventory_content[active_slot] = null
 	refresh_inventory_bar()
 
+func consume_item(item: Item) -> void:
+	if item not in inventory_content:
+		return
+	
+	var index = inventory_content.find(item)
+	EventBus.item_used.emit(inventory_content[index])
+	inventory_content[index] = null
+	refresh_inventory_bar()
+
 func drop_item(item: Item) -> void:
 	EventBus.item_spawned.emit(item, player.global_position)
 

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://dos3jwa7ljsdk"
+path="res://.godot/imported/act01-quest01-2.dialogue-31b2b2f1d317ee49af8afc9e5f549c87.tres"
+
+[deps]
+
+source_file="res://resource/act01-quest01-2.dialogue"
+dest_files=["res://.godot/imported/act01-quest01-2.dialogue-31b2b2f1d317ee49af8afc9e5f549c87.tres"]
+
+[params]
+
+defaults=true

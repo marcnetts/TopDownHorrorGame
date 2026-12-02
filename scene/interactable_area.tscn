@@ -11,8 +11,12 @@ script = ExtResource("1_q3fsk")
 shape = SubResource("RectangleShape2D_0yc80")
 
 [node name="DebugLabel" type="Label" parent="." unique_id=2133107593]
-offset_left = 2.0
-offset_top = -2.0
-offset_right = 38.0
-offset_bottom = 21.0
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -18.0
+offset_right = 18.0
+offset_bottom = 23.0
+grow_horizontal = 2
 text = "BUG"
+horizontal_alignment = 1

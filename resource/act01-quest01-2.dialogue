@@ -1,0 +1,6 @@
+~ start
+Você pega um livro estranho no chão...
+Mesmo no escuro, você consegue ver alguns monstros desenhados nela.
+Huh? Que barulho foi esse atrás?
+$> EventBus.act01_monstro_spawn.emit()
+=> END

@@ -16,6 +16,7 @@ func _on_interacted() -> void:
 		EventBus.inventory_requested.emit(self)
 		if key in inventory.inventory_content:
 			open()
+			inventory.consume_item(key)
 		else:
 			barred()
 

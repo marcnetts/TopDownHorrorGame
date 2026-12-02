@@ -5,9 +5,9 @@
 
 [node name="NPC" type="Node2D" unique_id=421740865]
 
-[node name="InteractableArea" parent="." unique_id=6959967 instance=ExtResource("1_54ctn")]
-
 [node name="Sprite" type="Sprite2D" parent="." unique_id=1186423731]
+
+[node name="InteractableArea" parent="." unique_id=6959967 instance=ExtResource("1_54ctn")]
 
 [node name="Entity" type="Node" parent="." unique_id=1288981648]
 script = ExtResource("2_ab2no")

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://oi14jlrulo5n"
-path="res://.godot/imported/source-asset-marcos.svg-694e321ec4408ca14d6d439a9b02b5d9.ctex"
+uid="uid://ky72dh4r6gio"
+path="res://.godot/imported/personagem.svg-458994068c8bfe639e039f390c11965d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://asset/source-asset-marcos.svg"
-dest_files=["res://.godot/imported/source-asset-marcos.svg-694e321ec4408ca14d6d439a9b02b5d9.ctex"]
+source_file="res://asset/personagem.svg"
+dest_files=["res://.godot/imported/personagem.svg-458994068c8bfe639e039f390c11965d.ctex"]
 
 [params]
 

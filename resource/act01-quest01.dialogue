@@ -1,8 +1,10 @@
 ~ start
+$> EventBus.game_paused.emit()
 Renato: Olá, ajuda!
 Renato: Tinha algo se mexendo dentro da sala do outro lado! Será um monstro?
 Renato: Vou te dar a chave se quiser olhar.
 $> EventBus.item_collected.emit(load("res://resource/item_key_kitchen.tres"), [])
+$> EventBus.game_playing.emit()
 #Nathan: [[Hi|Hello|Howdy]], this is some dialogue.
 #Nathan: Here are some choices.
 #- First one

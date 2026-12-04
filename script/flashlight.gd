@@ -12,15 +12,25 @@ enum InputController {MOUSE, JOYSTICK}
 @export var controller_style: InputController = InputController.MOUSE
 @onready var battery_bar: ProgressBar = %BatteryBar
 
+var is_playing = true
+
 func _ready() -> void:
 	_on_switch()
 	update_battery_hud()
 	EventBus.item_used.connect(_on_item_used)
+	EventBus.game_paused.connect(_on_game_paused)
+	EventBus.game_playing.connect(_on_game_resumed)
+
+func _on_game_paused() -> void:
+	is_playing = false
+
+func _on_game_resumed() -> void:
+	is_playing = true
 
 func _physics_process(delta: float) -> void:
 	update_direction()
 	if lit:
-		battery -= delta * 0.4
+		battery -= delta * 0.03 * (1 if is_playing else 0)
 		#battery -= delta * 0.004
 		battery = clampf(battery, 0, 1)
 		if battery == 0.0:
